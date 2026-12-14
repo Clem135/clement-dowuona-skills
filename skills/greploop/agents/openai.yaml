@@ -1,0 +1,3 @@
+interface:
+  display_name: "Greploop"
+  short_description: "Bounded Greptile review-and-repair loop"

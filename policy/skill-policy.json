@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "source_extensions": [
+    ".js",
+    ".jsx",
+    ".ts",
+    ".tsx",
+    ".mjs",
+    ".cjs",
+    ".py",
+    ".go",
+    ".rs",
+    ".java",
+    ".rb",
+    ".php",
+    ".swift",
+    ".kt",
+    ".kts",
+    ".c",
+    ".cc",
+    ".cpp",
+    ".h",
+    ".hpp",
+    ".m",
+    ".mm",
+    ".cs",
+    ".scala",
+    ".ex",
+    ".exs",
+    ".dart",
+    ".lua",
+    ".sql",
+    ".vue",
+    ".svelte",
+    ".astro",
+    ".sh",
+    ".bash",
+    ".zsh",
+    ".mts",
+    ".cts"
+  ],
+  "test_path_patterns": [
+    "(?i)/(tests?|__tests__|specs?|e2e|cypress|testdata|fixtures|__fixtures__|snapshots|__snapshots__|__mocks__)/",
+    "/[A-Za-z0-9]*Tests?/",
+    "(?i)\\.(test|spec|cy|e2e|fixture)\\.[a-z0-9]+$",
+    "(?i)[_-](test|spec)\\.[a-z0-9]+$",
+    "(?i)/(test_[^/]*|tests\\.py|conftest\\.py)$",
+    "/[^/]*(Test|Tests|Spec|Specs)\\.(swift|kt|kts|java|cs|scala|m|mm|dart)$"
+  ],
+  "ignored_dirs": [
+    ".git",
+    "node_modules",
+    ".next",
+    "__pycache__",
+    ".cache",
+    ".turbo",
+    ".parcel-cache",
+    ".venv",
+    "venv"
+  ],
+  "generated_dirs": [
+    "dist",
+    "build",
+    "out",
+    "target",
+    "coverage",
+    "vendor"
+  ],
+  "code_roots": [
+    "src",
+    "app",
+    "lib",
+    "source",
+    "pkg",
+    "internal",
+    "cmd"
+  ],
+  "ignored_name_patterns": [
+    "(?i)\\.config\\.[cm]?[jt]s$",
+    "(?i)^\\.[\\w-]+rc\\.[cm]?[jt]s$",
+    "^setup\\.py$"
+  ],
+  "scratch_dirs": [
+    "/tmp/",
+    "/private/tmp/",
+    "/var/folders/",
+    "/private/var/folders/"
+  ],
+  "edit_skills": {
+    "tdd": "review",
+    "refactor": "review",
+    "simplify": "review",
+    "implement": "review",
+    "implement-spec": "review",
+    "cargo-cult": "review",
+    "prototype": "scratch",
+    "wizard": "scratch",
+    "greploop": "no-review",
+    "git-workflow": "neutral",
+    "unslop": "neutral",
+    "evidence-driven-testing": "this-turn"
+  },
+  "diagnosis": {
+    "skill": "diagnosing-bugs",
+    "review": "strict",
+    "tag": "[DEBUG-",
+    "fix_now_phrases": [
+      "fix without review",
+      "fix it without review",
+      "skip the diagnosis review"
+    ]
+  },
+  "git_gate": {
+    "skill": "git-workflow",
+    "commands": [
+      "git commit",
+      "git push",
+      "git merge",
+      "git rebase",
+      "git cherry-pick",
+      "git revert",
+      "git tag",
+      "git am",
+      "gh pr create",
+      "gh pr merge",
+      "gh release create",
+      "glab mr create",
+      "glab mr merge"
+    ]
+  },
+  "review_gate": {
+    "skill": "code-review",
+    "commands": [
+      "git push",
+      "gh pr create",
+      "glab mr create"
+    ]
+  },
+  "stop_review": "each-turn",
+  "skip_phrases": [
+    "skip skills",
+    "skip the skills",
+    "no skills needed"
+  ],
+  "reload_after_compact": {
+    "claude": false,
+    "factory": true,
+    "codex": true
+  },
+  "user_reply_tools": [
+    "AskUserQuestion",
+    "ExitPlanMode",
+    "AskUser",
+    "ExitSpecMode"
+  ],
+  "project": {
+    "max_chars": 8000,
+    "rules_file": "AGENTS.md",
+    "own_rules_files": {
+      "claude": ["CLAUDE.md", ".claude/CLAUDE.md"],
+      "factory": ["AGENTS.md"],
+      "codex": ["AGENTS.md"]
+    },
+    "skill_dirs": {
+      "claude": [".claude/skills"],
+      "factory": [".factory/skills", ".claude/skills", ".agents/skills"],
+      "codex": [".agents/skills"]
+    }
+  }
+}

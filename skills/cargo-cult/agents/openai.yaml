@@ -1,0 +1,3 @@
+interface:
+  display_name: "Cargo Cult"
+  short_description: "Audit code for unsupported mechanisms"

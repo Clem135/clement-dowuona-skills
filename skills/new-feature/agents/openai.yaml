@@ -1,0 +1,3 @@
+interface:
+  display_name: "New Feature"
+  short_description: "Set up an isolated worktree when needed"
